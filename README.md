@@ -24,10 +24,9 @@ Recommendations are based on historical data, not live fares, and may not reflec
 * InterpretML
 * Streamlit
 ## Installation
-git clone https://github.com/vireona/Flight_Fare_Prediction.git
-cd Flight_Fare_Prediction
-pip install -r requirements.txt
-streamlit run app.py
+`git clone https://github.com/vireona/Flight_Fare_Prediction.git`
+`cd Flight_Fare_Prediction`
+`pip install -r requirements.txt`
 ## Usage
-python train.py  (creates `model_bundle.joblib` and `metrics.json`, prints test metrics)
-streamlit run app.py
+`python train.py`  (creates `model_bundle.joblib` and `metrics.json`, prints test metrics)
+`streamlit run app.py`
